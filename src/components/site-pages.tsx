@@ -6,8 +6,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import vanityPhoto from "@/assets/contemporary-vanity.jpeg.asset.json";
-import finishedBathroomPhoto from "@/assets/finished-bathroom.jpeg.asset.json";
+import vanityPhotoAsset from "@/assets/contemporary-vanity.jpeg.asset.json";
+import finishedBathroomPhotoAsset from "@/assets/finished-bathroom.jpeg.asset.json";
 import renovationVideo from "@/assets/netshiavhela-renovation-showcase.mp4.asset.json";
 import {
   BUSINESS_ADDRESS,
@@ -19,6 +19,14 @@ import {
   SECONDARY_PHONE,
   WHATSAPP_PHONE,
 } from "@/components/site-shell";
+
+const publicStorageBaseUrl = import.meta.env["VITE_SUPABASE_URL"]?.replace(/\/+$/, "");
+const vanityPhotoUrl = publicStorageBaseUrl
+  ? `${publicStorageBaseUrl}/storage/v1/object/public/project-gallery/featured/contemporary-vanity.jpeg`
+  : vanityPhotoAsset.url;
+const finishedBathroomPhotoUrl = publicStorageBaseUrl
+  ? `${publicStorageBaseUrl}/storage/v1/object/public/project-gallery/featured/finished-bathroom.jpeg`
+  : finishedBathroomPhotoAsset.url;
 
 const services = [
   {
@@ -173,13 +181,13 @@ export function HomePage() {
         </div>
         <div className="project-grid">
           <ProjectCard
-            image={vanityPhoto.url}
+            image={vanityPhotoUrl}
             alt="Contemporary twin vanity with dark fixtures and a fine black tile detail"
             tag="Bathroom · A refined everyday ritual"
             title={<>A quiet moment, <em>well made.</em></>}
           />
           <ProjectCard
-            image={finishedBathroomPhoto.url}
+            image={finishedBathroomPhotoUrl}
             alt="Finished bathroom with a freestanding bath, white tile and a clean-lined vanity"
             tag="Bathroom · Clean lines"
             title={<>Room to <em>unwind.</em></>}
@@ -245,7 +253,7 @@ export function ServicesPage() {
         </div>
         <img
           className="services-feature-image"
-          src={finishedBathroomPhoto.url}
+          src={finishedBathroomPhotoUrl}
           alt="A finished bathroom featuring a freestanding bathtub and a contemporary vanity"
           loading="lazy"
         />
@@ -298,7 +306,7 @@ export function ProjectsPage() {
           <article className="gallery-item">
             <div className="gallery-image">
               <img
-                src={vanityPhoto.url}
+                src={vanityPhotoUrl}
                 alt="Close-up of a twin vanity with dark fittings and a black tile accent"
               />
               <div className="gallery-overlay">
@@ -317,7 +325,7 @@ export function ProjectsPage() {
           <article className="gallery-item">
             <div className="gallery-image">
               <img
-                src={finishedBathroomPhoto.url}
+                src={finishedBathroomPhotoUrl}
                 alt="A completed tiled bathroom with a freestanding bath and white vanity"
               />
               <div className="gallery-overlay">
@@ -361,7 +369,7 @@ export function AboutPage() {
       <section className="site-container about-story">
         <div className="about-story-image">
           <img
-            src={vanityPhoto.url}
+            src={vanityPhotoUrl}
             alt="A close view of careful bathroom finishing and modern dark fixtures"
             loading="lazy"
           />
