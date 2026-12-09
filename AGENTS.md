@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project-specific architecture
+
+- Keep the public business pages as separate routes with one shared site shell, and enforce media-management access through backend permissions so visitors only browse approved work.
