@@ -1,14 +1,16 @@
-# Welcome to your Lovable project
+# Netshiavhela
+
+Create a 5 page website for this business use the first video on the hero section on autoplay with no sound with words hovering over it then use the rest of the media for display and projects, use creative fonts like Italics not default fonts and use a luxury then use the screenshots for the theme, also don't upload screenshots into the website just take the information don't upload an image full of words, also when uploading project don't make it look basic also use words on the photos, make it have a public storage bucket, Ensure vite.config.ts explicitly includes an initialized plugins array (plugins: [...]) in defineConfig so Cloudflare deployment tools can successfully modify it.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/22d19b53-c7b5-4d6b-b3ac-ff4aa326d2de).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +22,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
